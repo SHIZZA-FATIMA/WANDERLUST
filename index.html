@@ -1,0 +1,654 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WANDERLUST | Explore The World</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="bg-[#fffaf4]">
+
+<!-- NAVBAR -->
+<header class="fixed top-0 left-0 w-full z-50 bg-white/95 shadow-md">
+    <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+        <a href="#home" class="logo text-3xl font-bold">
+            WANDER<span>LUST.</span>
+        </a>
+
+        <div id="navLinks" class="nav-links flex items-center gap-8">
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#places"> Places</a>
+            <a href="#hotels">Hotels </a>
+             <a href="#booking">Book Your Trip</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <a href="#places" class="nav-btn hidden md:block">
+            Explore Now
+        </a>
+
+        <button id="menuBtn" class="md:hidden text-2xl text-[#641e32]">
+            <i class="fas fa-bars"></i>
+        </button>
+
+    </nav>
+</header>
+
+
+<!-- HOME SECTION -->
+<section id="home" class="hero relative flex items-center">
+
+    <img src="banner.jpg" alt="Beautiful travel destination"
+         class="absolute inset-0 w-full h-full object-cover">
+
+    <div class="absolute inset-0 bg-black/50"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-6 text-white w-full">
+
+        <p class="uppercase tracking-[5px] text-[#e5c27d] mb-5">
+            Discover The Beauty Of The World
+        </p>
+
+        <h1 class="hero-title mb-6">
+            Explore The World,<br>
+            <span>Discover Yourself.</span>
+        </h1>
+
+        <p class="text-lg text-gray-200 max-w-xl leading-8 mb-9">
+            Discover breathtaking destinations, unforgettable adventures
+            and beautiful places waiting for you to explore.
+        </p>
+
+        <a href="#places" class="main-btn">
+            Explore Destinations <i class="fas fa-arrow-right ml-2"></i>
+        </a>
+
+    </div>
+
+    <div class="hero-bottom">
+        <span><i class="fas fa-globe mr-2"></i> Explore More</span>
+        <span>Travel Beyond Limits</span>
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section id="about" class="py-24 px-6">
+
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-14 items-center">
+
+        <div class="about-image">
+            <img src="about.jpg" alt="Beautiful nature and travel">
+        
+        </div>
+
+        <div>
+            <p class="section-tag">ABOUT WANDERLUST</p>
+
+            <h2 class="section-title">
+                Making Your Travel Dreams Come True
+            </h2>
+
+            <p class="text-gray-600 leading-8 mt-6">
+                Welcome to WANDERLUST, your inspiration for exploring
+                the world's most beautiful destinations.
+                We believe every journey creates a special memory
+                and every destination has a story to tell.
+            </p>
+
+            <p class="text-gray-600 leading-8 mt-4">
+                From peaceful beaches to breathtaking mountains
+                and beautiful cities, discover places that make
+                your travel experience unforgettable.
+            </p>
+
+            <div class="grid grid-cols-2 gap-6 mt-8">
+                <div>
+                    <h3 class="about-number">50+</h3>
+                    <p class="text-gray-500">Beautiful Places</p>
+                </div>
+                <div>
+                    <h3 class="about-number">20+</h3>
+                    <p class="text-gray-500">Countries To Explore</p>
+                </div>
+            </div>
+
+            <a href="#destinations" class="main-btn inline-block mt-8">
+                Discover More
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+
+   
+<!-- DESTINATIONS SECTION -->
+<section id="destinations" class="py-24 px-6 bg-[#f3e9dd]">
+
+    <div class="max-w-7xl mx-auto text-center">
+
+        <p class="section-tag">FIND YOUR NEXT ADVENTURE</p>
+        <h2 class="section-title">Explore Destinations</h2>
+
+        <p class="text-gray-600 max-w-2xl mx-auto mt-5 leading-8">
+            The world is full of wonderful places.
+            Choose your next destination and start exploring.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7 mt-14">
+
+            <div class="destination-item">
+                <img src="beachess.jpg" alt="Beach destinations">
+                <div class="destination-content">
+                    <i class="fas fa-umbrella-beach"></i>
+                    <h3>Beach Destinations</h3>
+                    <p>Relax and enjoy beautiful beaches.</p>
+                </div>
+            </div>
+
+            <div class="destination-item">
+                <img src="mountains.jpg" alt="Mountain escapes">
+                <div class="destination-content">
+                    <i class="fas fa-mountain"></i>
+                    <h3>Mountain Escapes</h3>
+                    <p>Discover peaceful mountain views.</p>
+                </div>
+            </div>
+
+            <div class="destination-item">
+                <img src="cities.jpg" alt="Beautiful cities">
+                <div class="destination-content">
+                    <i class="fas fa-city"></i>
+                    <h3>Beautiful Cities</h3>
+                    <p>Explore amazing city life.</p>
+                </div>
+            </div>
+
+            <div class="destination-item">
+                <img src="historic.jpg" alt="Historic places">
+                <div class="destination-content">
+                    <i class="fas fa-landmark"></i>
+                    <h3>Historic Places</h3>
+                    <p>Discover history and culture.</p>
+                </div>
+            </div>
+
+            <div class="destination-item">
+                <img src="nature.jpg" alt="Nature and wildlife">
+                <div class="destination-content">
+                    <i class="fas fa-tree"></i>
+                    <h3>Nature & Wildlife</h3>
+                    <p>Experience the beauty of nature.</p>
+                </div>
+            </div>
+
+            <div class="destination-item">
+                <img src="adventures.jpg" alt="World adventures">
+                <div class="destination-content">
+                    <i class="fas fa-globe"></i>
+                    <h3>World Adventures</h3>
+                    <p>Find your next adventure.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+<!-- POPULAR PLACES SECTION -->
+<section id="places" class="py-24 px-6">
+
+    <div class="max-w-7xl mx-auto">
+
+        <div class="text-center mb-14">
+            <p class="section-tag">TOP TRAVEL PICKS</p>
+            <h2 class="section-title">Popular Places</h2>
+            <p class="text-gray-600 mt-5">
+                Explore some of the world's most beautiful destinations.
+            </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-9">
+
+            <!-- BALI -->
+            <div class="place-card">
+                <div class="place-image">
+                    <img src="bali.jpg" alt="Bali Indonesia">
+                    <span class="place-label">Indonesia</span>
+                </div>
+                <div class="p-6">
+                    <h3>Bali, Indonesia</h3>
+                    <p>Enjoy tropical beaches, green landscapes
+                    and unforgettable island adventures.</p>
+                    <a href="#contact">Explore Place <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- PARIS -->
+            <div class="place-card">
+                <div class="place-image">
+                    <img src="paris.jpg" alt="Paris France">
+                    <span class="place-label">France</span>
+                </div>
+                <div class="p-6">
+                    <h3>Paris, France</h3>
+                    <p>Discover romantic streets, beautiful
+                    architecture and iconic landmarks.</p>
+                    <a href="#contact">Explore Place <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- SWITZERLAND -->
+            <div class="place-card">
+                <div class="place-image">
+                    <img src="switzerland.jpg" alt="Switzerland">
+                    <span class="place-label">Switzerland</span>
+                </div>
+                <div class="p-6">
+                    <h3>Swiss Alps</h3>
+                    <p>Experience stunning mountains, peaceful
+                    lakes and breathtaking natural views.</p>
+                    <a href="#contact">Explore Place <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- TURKEY -->
+            <div class="place-card">
+                <div class="place-image">
+                    <img src="istambul.jpg" alt="Turkey">
+                    <span class="place-label">Turkey</span>
+                </div>
+                <div class="p-6">
+                    <h3>Istanbul, Turkey</h3>
+                    <p>Explore beautiful architecture, historic
+                    places and fascinating culture.</p>
+                    <a href="#contact">Explore Place <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- MALDIVES -->
+            <div class="place-card">
+                <div class="place-image">
+                    <img src="maldives.jpg" alt="Maldives">
+                    <span class="place-label">Maldives</span>
+                </div>
+                <div class="p-6">
+                    <h3>Maldives</h3>
+                    <p>Enjoy crystal-clear waters, tropical
+                    islands and peaceful ocean views.</p>
+                    <a href="#contact">Explore Place <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- DUBAI -->
+            <div class="place-card">
+                <div class="place-image">
+                    <img src="dubai.jpg" alt="Dubai">
+                    <span class="place-label">UAE</span>
+                </div>
+                <div class="p-6">
+                    <h3>Dubai, UAE</h3>
+                    <p>Discover modern architecture, exciting
+                    attractions and beautiful city views.</p>
+                    <a href="#contact">Explore Place <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+           
+<!-- SEOUL -->
+<div class="place-card">
+    <div class="place-image">
+        <img src="seoul.jpg" alt="Seoul South Korea">
+        <span class="place-label">South Korea</span>
+    </div>
+    <div class="p-6">
+        <h3>Seoul, South Korea</h3>
+        <p>Discover beautiful palaces, modern skyscrapers,
+        vibrant streets and Korean culture.</p>
+        <a href="#contact">Explore Place <i class="fas fa-arrow-right"></i></a>
+    </div>
+</div>
+
+<!-- TOKYO -->
+<div class="place-card">
+    <div class="place-image">
+        <img src="japan.jpg" alt="Tokyo Japan">
+        <span class="place-label">Japan</span>
+    </div>
+    <div class="p-6">
+        <h3>Tokyo, Japan</h3>
+        <p>Experience exciting city life, traditional temples
+        and amazing Japanese culture.</p>
+        <a href="#contact">Explore Place <i class="fas fa-arrow-right"></i></a>
+    </div>
+</div>
+
+<!-- NEW YORK -->
+<div class="place-card">
+    <div class="place-image">
+        <img src="new york.jpg" alt="New York USA">
+        <span class="place-label">USA</span>
+    </div>
+    <div class="p-6">
+        <h3>New York, USA</h3>
+        <p>Explore iconic landmarks, famous streets
+        and the energy of the city.</p>
+        <a href="#contact">Explore Place <i class="fas fa-arrow-right"></i></a>
+    </div>
+</div>
+
+        </div>
+
+    </div>
+
+</section> 
+
+<!-- Hotels & Resorts Section -->
+<section id="hotels" class="hotels-section">
+
+    <div class="hotels-heading">
+        <span>STAY IN COMFORT</span>
+        <h2>Hotels & Resorts</h2>
+        <p>
+            Find your perfect stay and make every journey
+            unforgettable with beautiful hotels and resorts.
+        </p>
+    </div>
+
+    <div class="hotels-container">
+
+        <!-- Luxury Stays -->
+        <div class="hotel-card">
+            <div class="hotel-image">
+                <img src="luxary.jpg" alt="Luxury Hotel">
+            </div>
+            <div class="hotel-content">
+                <h3>Luxury Stays</h3>
+                <p>
+                    Discover elegant hotels, premium comfort
+                    and beautiful interiors for a memorable stay.
+                </p>
+                <a href="#booking" class="hotel-btn">Explore More</a>
+            </div>
+        </div>
+
+        <!-- Beachfront Resorts -->
+        <div class="hotel-card">
+            <div class="hotel-image">
+                <img src="beach-front.jpg" alt="Beachfront Resort">
+            </div>
+            <div class="hotel-content">
+                <h3>Beachfront Resorts</h3>
+                <p>
+                    Enjoy peaceful escapes, stunning ocean views
+                    and relaxing beachside experiences.
+                </p>
+                <a href="#booking" class="hotel-btn">Explore More</a>
+            </div>
+        </div>
+
+        <!-- Mountain Retreats -->
+        <div class="hotel-card">
+            <div class="hotel-image">
+                <img src="mountain.jpg" alt="Mountain Retreat">
+            </div>
+            <div class="hotel-content">
+                <h3>Mountain Retreats</h3>
+                <p>
+                    Escape into nature and enjoy peaceful stays
+                    surrounded by breathtaking mountain views.
+                </p>
+                <a href="#booking" class="hotel-btn">Explore More</a>
+            </div>
+        </div>
+
+        <!-- City Hotels -->
+        <div class="hotel-card">
+            <div class="hotel-image">
+                <img src="city.jpg" alt="City Hotel">
+            </div>
+            <div class="hotel-content">
+                <h3>City Hotels</h3>
+                <p>
+                    Stay close to city attractions, shopping
+                    destinations and exciting experiences.
+                </p>
+                <a href="#booking" class="hotel-btn">Explore More</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- BOOK YOUR TRIP SECTION -->
+<section id="booking" class="booking-section">
+
+    <div class="booking-heading">
+        <p>START YOUR JOURNEY</p>
+        <h2>Book Your Next Adventure</h2>
+        <span>Your dream destination is just one step away.</span>
+    </div>
+
+    <div class="booking-container">
+
+        <!-- LEFT IMAGE -->
+        <div class="booking-image">
+            <img src="travel.jpg" alt="Beautiful travel destination">
+        </div>
+
+        <!-- RIGHT FORM -->
+        <div class="booking-form-container">
+
+            <h3>Plan Your Trip</h3>
+
+            <form action="#" method="get">
+
+                <label>Choose Destination</label>
+                <select name="destination" required>
+                    <option value="">Select Destination</option>
+                    <option>Seoul, South Korea</option>
+                    <option>Paris, France</option>
+                    <option>Bali, Indonesia</option>
+                    <option>Tokyo, Japan</option>
+                    <option>Dubai, UAE</option>
+                    <option>New York, USA</option>
+                    <option>Switzerland</option>
+                    <option>Maldives</option>
+                </select>
+
+                <div class="booking-row">
+
+                    <div>
+                        <label>Departure Date</label>
+                        <input type="date" name="departure" required>
+                    </div>
+
+                    <div>
+                        <label>Return Date</label>
+                        <input type="date" name="return" required>
+                    </div>
+
+                </div>
+
+                <label>Number of Travelers</label>
+                <select name="travelers" required>
+                    <option value="">Select Travelers</option>
+                    <option>1 Traveler</option>
+                    <option>2 Travelers</option>
+                    <option>3 Travelers</option>
+                    <option>4 Travelers</option>
+                    <option>5+ Travelers</option>
+                </select>
+
+                <label>Travel Type</label>
+                <select name="travel-type" required>
+                    <option value="">Select Travel Type</option>
+                    <option>Family Vacation</option>
+                    <option>Adventure</option>
+                    <option>Relaxation</option>
+                    <option>Nature & Wildlife</option>
+                    <option>City Exploration</option>
+                </select>
+
+                <button type="submit">Book Your Trip</button>
+
+            </form>
+        </div>
+
+    </div>
+</section>
+
+
+
+<!-- REVIEWS SECTION -->
+<section id="reviews" class="py-24 px-6 bg-[#f3e9dd]">
+
+    <div class="max-w-7xl mx-auto text-center">
+
+        <p class="section-tag">TRAVEL STORIES</p>
+        <h2 class="section-title">What People Say</h2>
+
+        <div class="grid md:grid-cols-3 gap-8 mt-14">
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"WANDERLUST helped me discover
+                beautiful places and inspired me
+                to explore the world."</p>
+                <h3>Emily Johnson</h3>
+                <span>Travel Enthusiast</span>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"A beautiful travel experience!
+                The destinations and inspiration
+                are absolutely amazing."</p>
+                <h3>Daniel Smith</h3>
+                <span>Adventure Lover</span>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Every destination has something
+                special. I love exploring the
+                world through WANDERLUST."</p>
+                <h3>Sophia Williams</h3>
+                <span>Explorer</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="py-24 px-6">
+
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-14">
+
+        <div>
+            <p class="section-tag">GET IN TOUCH</p>
+
+            <h2 class="section-title">
+                Let's Plan Your Next Journey
+            </h2>
+
+            <p class="text-gray-600 leading-8 mt-6">
+                Have a question or need travel inspiration?
+                Send us a message and let's start
+                planning your next adventure.
+            </p>
+
+            <div class="contact-info mt-9">
+                <p><i class="fas fa-envelope"></i>wanderlust@gmail.com</p>
+                <p><i class="fas fa-phone"></i> +123 456 7890</p>
+                <p><i class="fas fa-location-dot"></i> Explore The World</p>
+            </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+
+            <input type="text" placeholder="Your Name" required>
+
+            <input type="email" placeholder="Your Email" required>
+
+            <input type="text" placeholder="Subject" required>
+
+            <textarea rows="6" placeholder="Your Message" required></textarea>
+
+            <button type="submit" class="main-btn w-full">
+                Send Message <i class="fas fa-paper-plane ml-2"></i>
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer px-6 py-12">
+
+    <div class="max-w-7xl mx-auto text-center">
+
+        <a href="#home" class="logo text-3xl text-white">
+            WANDER<span>LUST.</span>
+        </a>
+
+        <p class="text-gray-300 mt-5">
+            Explore the World, Discover Yourself.
+        </p>
+
+        <div class="footer-links flex justify-center flex-wrap gap-7 mt-8">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#places"> Places</a>
+            <a href="#hotels">Hotels </a>
+            <a href="#booking">Book Your Trip</a>
+            <a href="#reviews">Customer Reviews</a>
+            <a href="#contact">Contact Us</a>
+        </div>
+
+        <div class="social-links mt-8 flex justify-center gap-6">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-pinterest-p"></i></a>
+        </div>
+
+        <div class="border-t border-white/20 mt-9 pt-7">
+            <p class="text-gray-400 text-sm">
+                © 2026 WANDERLUST. All Rights Reserved.
+            </p>
+        </div>
+
+    </div>
+
+</footer>
+
+
+
+</body>
+</html>
